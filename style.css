@@ -1,0 +1,53 @@
+:root{--blue:#0b5fff;--blue-dark:#0847c4;--navy:#0a1f44;--light:#eef4ff;--text:#1b2a41;--radius:12px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;color:var(--text);line-height:1.6;background:#fff}
+a{color:inherit}
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;padding:.9rem 5%;background:var(--navy);color:#fff}
+.logo{font-weight:800;font-size:1.3rem;text-decoration:none}
+.nav nav a{margin-left:1.4rem;text-decoration:none;opacity:.9}
+.nav nav a:hover{opacity:1;text-decoration:underline}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:5rem 5%;background:linear-gradient(135deg,var(--blue),var(--blue-dark));color:#fff}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.1;margin:0 0 1rem;max-width:14ch}
+.hero p{font-size:1.15rem;max-width:44ch;margin:0 0 1.6rem}
+.hero-car{width:min(380px,40%);flex-shrink:0}
+.btn{display:inline-block;background:#fff;color:var(--blue);border:2px solid #fff;padding:.75rem 1.5rem;border-radius:999px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--light)}
+.btn:focus-visible,.chip:focus-visible,input:focus-visible,.close:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+.section{padding:4rem 5%}
+.section h2{font-size:2rem;margin:0 0 1.2rem;color:var(--navy)}
+.alt{background:var(--light)}
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{border:2px solid var(--blue);background:#fff;color:var(--blue);padding:.4rem 1.1rem;border-radius:999px;font:inherit;font-weight:600;cursor:pointer}
+.chip.active,.chip:hover{background:var(--blue);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem}
+.card{border:1px solid #d6e2ff;border-radius:var(--radius);padding:1.4rem;background:#fff;box-shadow:0 2px 8px rgba(11,95,255,.08)}
+.card[hidden]{display:none}
+.card h3{margin:.8rem 0 .2rem;font-size:1.25rem}
+.tag{background:var(--light);color:var(--blue);font-weight:600;font-size:.85rem;padding:.2rem .7rem;border-radius:999px}
+.specs{margin:0;color:#52607a}
+.price{font-size:1.6rem;font-weight:800;color:var(--blue);margin:.8rem 0}
+.price small{font-size:.9rem;font-weight:400;color:#52607a}
+.card .btn,.dialog .btn{background:var(--blue);color:#fff;border-color:var(--blue)}
+.card .btn:hover,.dialog .btn:hover{background:var(--blue-dark)}
+.full{width:100%;text-align:center}
+.steps{max-width:60ch;padding-left:1.2rem;font-size:1.1rem}
+.steps li{margin-bottom:.8rem}
+.footer{background:var(--navy);color:#fff;text-align:center;padding:2rem 5%}
+.footer p{margin:.3rem 0}
+.modal{position:fixed;inset:0;background:rgba(10,31,68,.65);display:flex;align-items:center;justify-content:center;padding:1rem;z-index:10}
+.modal[hidden]{display:none}
+.dialog{position:relative;background:#fff;border-radius:var(--radius);padding:2rem;width:100%;max-width:460px;max-height:92vh;overflow:auto}
+.dialog h2{margin:0 0 1rem;color:var(--navy);font-size:1.5rem}
+.close{position:absolute;top:.6rem;right:.9rem;background:none;border:0;font-size:2rem;cursor:pointer;color:#52607a}
+label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.9rem}
+input{display:block;width:100%;margin-top:.3rem;padding:.65rem .8rem;border:1.5px solid #b9c9ee;border-radius:8px;font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.total{font-weight:800;color:var(--blue);font-size:1.1rem;margin:.2rem 0 .6rem}
+.error{color:#c1121f;font-weight:600;min-height:1.2em;margin:0 0 .6rem}
+.plain{background:var(--light);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:1rem}
+.result{background:#fff;border-top:6px solid var(--blue);border-radius:var(--radius);padding:2rem;max-width:480px;width:100%}
+.result h1{color:var(--navy);margin-top:0}
+.result .btn{background:var(--blue);color:#fff;border-color:var(--blue)}
+@media(max-width:700px){.hero{flex-direction:column;align-items:flex-start;padding:3rem 5%}.hero-car{width:70%}.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
